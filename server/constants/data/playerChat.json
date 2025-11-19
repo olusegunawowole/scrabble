@@ -1,0 +1,8 @@
+[
+  { "chatId": 1, "playerId": 2 },
+  { "chatId": 1, "playerId": 3 },
+  { "chatId": 2, "playerId": 2 },
+  { "chatId": 2, "playerId": 4 },
+  { "chatId": 3, "playerId": 3 },
+  { "chatId": 3, "playerId": 4 }
+]

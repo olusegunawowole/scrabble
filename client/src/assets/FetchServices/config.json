@@ -1,0 +1,5 @@
+{
+  "withCredentials": true,
+  "baseUrl": "",
+  "baseUrl2": "http://localhost:5000"
+}

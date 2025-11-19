@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Confirm Your Email Address</title>
+  {{> styles }}
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>Confirm Your Email Address</h2>
+    </div>
+    <div class="content">
+      <p>Hi {{firstName}},</p>
+      <p>
+        Thanks for signing up with <b>{{companyName}}</b>! To complete your
+        registration and activate your account, please confirm your email
+        address by clicking the link below:
+      </p>
+      <p><a href={{url}}>Confirm My Email</a></p>
+      <p>
+        If you didn’t create this account, you can safely ignore this email.
+      </p>
+      <p>We’re excited to have you on board!</p>
+      <p>
+        If you have any questions, feel free to reach out to us at
+        <a href="mailto:{{email}}">{{email}}</a>.
+      </p>
+      <p>
+        Best regards, <br />
+        The {{companyName}} Team
+      </p>
+    </div>
+
+    <div class="footer">
+      <p>&copy; {{year}} {{companyName}}. All rights reserved.</p>
+    </div>
+  </div>
+</body>
+
+</html>

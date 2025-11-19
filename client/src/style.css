@@ -1,0 +1,66 @@
+.main-container {
+    width: 1120px;
+    height: inherit;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5px;
+    padding: 10px;
+    border: 1px lightgray solid;
+  }
+  
+  header > h1 {
+    margin: 0px;
+    text-align-last: center;
+    background: linear-gradient(
+      135deg,
+      #5335cf 0%,
+      #de005e 25%,
+      #f66e48 50%,
+      #de005e 75%,
+      #5335cf 100%
+    );
+    color: white;
+    text-shadow: 0 1px #687568, 1px 0 #687568, 0 -1px #687568;
+    font-size: 3em;
+  }
+  
+  header > hr {
+    height: 5px;
+    border-width: 0;
+    background: linear-gradient(
+      135deg,
+      #5335cf 0%,
+      #de005e 25%,
+      #f66e48 50%,
+      #de005e 75%,
+      #5335cf 100%
+    );
+  }
+ 
+  .topNavList {
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    background-color: #333333;
+  }
+
+ .topNavList > li {
+    float: left;
+  }
+  
+  .topNavAnchor {
+    color: #ffffff;
+    display: block;
+    text-decoration: none;
+    padding: 16px;
+  }
+  
+  a.topNavAnchor:hover {
+    background-color: #111111;
+  }
+
+  .active {
+    font-weight: bold;
+  }
+  

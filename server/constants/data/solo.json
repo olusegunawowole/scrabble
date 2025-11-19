@@ -1,0 +1,6473 @@
+[
+  {
+    "level": 1,
+    "status": "In progress",
+    "tileBag": "EPSDUAAFOHGSIDL*EATTAPDVLENRROXNIIRN*ETKERJSIHITATUMBLEEWIAAOISEAHSADOTOHFNBTZNCEQYCYOEDWO",
+    "playerId": 2,
+    "rack": "GUREELE",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "RMOGVIU",
+    "botScore": 16,
+    "lastMove": "GUIRO",
+    "lastPoints": 16,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "G",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "U",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "GUIRO(16)"
+  },
+  {
+    "level": 2,
+    "status": "Locked",
+    "tileBag": "EHJOALTSETUO*KUADRVIHDIOHEEOMSBIYANLCCSSAARTRZENEAW*FADXOQPIUEDASIITGOWNEGRRNRETIOAVIHEELU",
+    "playerId": 2,
+    "rack": "FLBDPTY",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "MOEEGTN",
+    "botScore": 18,
+    "lastMove": "MOTEN",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "M",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 3,
+    "status": "Locked",
+    "tileBag": "EUAIOHTGOTXOESEEUVSUAOZNDIAPEBLNPWTVTHDESTIIAASWOSCE*OGCO*EFOINTRIRLKRRMYLHTRAHDBUDJEFAELQ",
+    "playerId": 2,
+    "rack": "ANYDENR",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "MGAEEII",
+    "botScore": 20,
+    "lastMove": "IMAGE",
+    "lastPoints": 20,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "M",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "G",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 20"
+  },
+  {
+    "level": 4,
+    "status": "Locked",
+    "tileBag": "UAEORNETXEEAWALEOEEIZAQEMGBYLSNSEHFVNEITJRUUEERIOSTMNIARFIPWDVSSHBRNADPUOTTIDKOEOROHTCAGIO",
+    "playerId": 2,
+    "rack": "*DDC*LA",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "IYATGLH",
+    "botScore": 22,
+    "lastMove": "ALIGHT",
+    "lastPoints": 22,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 2,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "G",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 22"
+  },
+  {
+    "level": 5,
+    "status": "Locked",
+    "tileBag": "ITKUMUENQWIYAY*GAOEXLCELNRDIEOVDBAOSRPAEBTREGUASRTSTISAIETMDEHAEDSENNCFWUJAOOEOLG*HVHIOHRN",
+    "playerId": 2,
+    "rack": "ITLEEIZ",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "OFRPADT",
+    "botScore": 18,
+    "lastMove": "DRAFT",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "F",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 6,
+    "status": "Locked",
+    "tileBag": "DFIASSLEEHROLECFMRAGITOVRATIIGJDEUEYDHCTWGIEMARANSHOU*OSOISUWDODINNRNXEVQAOLPTTENIAKAZOTTP",
+    "playerId": 2,
+    "rack": "YEREUAE",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "EBBELH*",
+    "botScore": 24,
+    "lastMove": "LEBBEK",
+    "lastPoints": 24,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "B",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "B",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "k",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 24"
+  },
+  {
+    "level": 7,
+    "status": "Locked",
+    "tileBag": "IFNEENOTAHSRYZDSRVNHASCTEUUGI*AAHATOBOUUIWEXF*LOORWAPTAGLIERBEIAHEMTOYASNPIEDLEKTERIOOTEJC",
+    "playerId": 2,
+    "rack": "MRGINDL",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "DESQVED",
+    "botScore": 20,
+    "lastMove": "DEEVS",
+    "lastPoints": 20,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "V",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 20"
+  },
+  {
+    "level": 8,
+    "status": "Locked",
+    "tileBag": "YZRLPVIEDRVLICBUHLFHADHIOAJWEA*TEFNTBAETWSUHNGIKPAGYUEIUEESAEOQDNLAXTTRGDOMIOISNTOOEMA*ESI",
+    "playerId": 2,
+    "rack": "RCSRNER",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "OEATEOD",
+    "botScore": 12,
+    "lastMove": "TEADE",
+    "lastPoints": 12,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 12"
+  },
+  {
+    "level": 9,
+    "status": "Locked",
+    "tileBag": "BPBNOAEIGRMRZLEWUATFRAUTOLJCDSVNDIOIOEEOALEEH*TIYKQAEUSWNNDREATXHAINFEEESISPGEDMOOLH*IEODU",
+    "playerId": 2,
+    "rack": "TTYATRR",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "CASHIVG",
+    "botScore": 28,
+    "lastMove": "CHIVS",
+    "lastPoints": 28,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "C",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "V",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 28"
+  },
+  {
+    "level": 10,
+    "status": "Locked",
+    "tileBag": "CIARLAOERFEIALAUDIONILAMCEJBNNTOKHTEUGGMIEPSNRYEREWOVWIATHEESTYHUDLXEEHTTQOESGTFS*DOVDDUIZ",
+    "playerId": 2,
+    "rack": "OIBNSRA",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "A*RAOPE",
+    "botScore": 53,
+    "lastMove": "APAREJO",
+    "lastPoints": 53,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 1,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "P",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "j",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 53"
+  },
+  {
+    "level": 1,
+    "status": "In progress",
+    "tileBag": "UI*VATTORSHAON*LRNEEVGRPTEMIOUIEFOEQFNDJYOOSTAAUIISSGLEETCTIZBWKERYROALMISBHIWEAECERDOEAPD",
+    "playerId": 3,
+    "rack": "AAXNTDU",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "NEDGLHH",
+    "botScore": 8,
+    "lastMove": "HEND",
+    "lastPoints": 8,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "HEND(8)"
+  },
+  {
+    "level": 2,
+    "status": "Locked",
+    "tileBag": "OUMIVSDAHIFNIP*ADRBTAIQVUENICHSHRIEXAWEARZFEECTSOTBEAELGGNTOW*KORLOOIEYMNAHSTEUATTGUEIOLJE",
+    "playerId": 3,
+    "rack": "EDEOYDN",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "DALRRSP",
+    "botScore": 20,
+    "lastMove": "SPALD",
+    "lastPoints": 20,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "P",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 20"
+  },
+  {
+    "level": 3,
+    "status": "Locked",
+    "tileBag": "IXAFTIOCYEHOEDEENQDPMGILLTPMTLAOERWUDHTFBAEWA*EEU*NREEGSERNURGSIOJRAYETHSTOOCDOBSIDNVKLIAH",
+    "playerId": 3,
+    "rack": "AUVZOIA",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "ESNIATR",
+    "botScore": 14,
+    "lastMove": "TRINES",
+    "lastPoints": 14,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 14"
+  },
+  {
+    "level": 4,
+    "status": "Locked",
+    "tileBag": "DPFNTE*IXGADUIESABERASITNWWSIHHROLHROLNORT*UOFAIRONSTTYMOAEZESECBEVGDPTGAROAQCDIDTEUEVHAJN",
+    "playerId": 3,
+    "rack": "UEEALOI",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "LEIMKYE",
+    "botScore": 24,
+    "lastMove": "KILEY",
+    "lastPoints": 24,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "K",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "Y",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 24"
+  },
+  {
+    "level": 5,
+    "status": "Locked",
+    "tileBag": "ORDDAGNUIDIEGIVU*DAMSKLROOLTINHETAEAFVLOWEERCJFEEDXPISOSUTQEATCROERPYOHBHNAAMTZETSYTIWAENB",
+    "playerId": 3,
+    "rack": "RHUGEAO",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "S*IEILN",
+    "botScore": 16,
+    "lastMove": "SILENI",
+    "lastPoints": 16,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 16"
+  },
+  {
+    "level": 6,
+    "status": "Locked",
+    "tileBag": "RADDUMAPIFHIWHEATEGHGFGATLTZOOEYCKASTSQEOETTTLIEEEWR*EARDELUNIDDESROSBAYOUR*JMAIENOPBINLVI",
+    "playerId": 3,
+    "rack": "VOOEANI",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "XHSRNCU",
+    "botScore": 26,
+    "lastMove": "CHURNS",
+    "lastPoints": 26,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 2,
+        "letter": "C",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "U",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 26"
+  },
+  {
+    "level": 7,
+    "status": "Locked",
+    "tileBag": "YWGTAORIUYN*FBVINDTEIUCAMOWEVIIAZOOUSTUODESIAGSMAODR*SEERLEHEPTHLTBILEDEJPTAQACNHROETEESNN",
+    "playerId": 3,
+    "rack": "GFERHKL",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "XRAODAI",
+    "botScore": 26,
+    "lastMove": "AXOID",
+    "lastPoints": 26,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "X",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 26"
+  },
+  {
+    "level": 8,
+    "status": "Locked",
+    "tileBag": "ARANJGAXSEFMHEIILEWSUIATPDOLAVLTN*GROERRDCIAUSOAEMEGEOWTE*OSQUAAYFINNTPDZTLTEHRVEOIDBKCHYE",
+    "playerId": 3,
+    "rack": "OOEHIEB",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "TUISDRN",
+    "botScore": 18,
+    "lastMove": "NUDIST",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "U",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 9,
+    "status": "Locked",
+    "tileBag": "OMOFHRCHGNEWEDIEGAARLYEUVANHP*CWNVXLDISLOTEOIGHPUTTDAEAODEST*RRQDEMBUASIUAIRSTFNLTEIKEIYTB",
+    "playerId": 3,
+    "rack": "SZEOOEJ",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "OEANIAR",
+    "botScore": 12,
+    "lastMove": "NAIRA",
+    "lastPoints": 12,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 12"
+  },
+  {
+    "level": 10,
+    "status": "Locked",
+    "tileBag": "SDJTAXTOYTIQRKWSRRTLSFU*INUIANESEECAEHEBCSEAINHDOMOIENEHHOFIPYVEEVELNDZOUAREOA*MOLWBGPGAAO",
+    "playerId": 3,
+    "rack": "RUDTRLT",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "EDTIGAI",
+    "botScore": 18,
+    "lastMove": "GAITED",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "G",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 1,
+    "status": "In progress",
+    "tileBag": "RAGCAUFOOHEPDSMORUOLHGEZINOJIXTAEAERAATROABNYISDEEEDSTNQWUSFELIMPGLSRT*IEVTKECIOYURE*IBLET",
+    "playerId": 4,
+    "rack": "DEAOAIW",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "NHVTHDN",
+    "botScore": 6,
+    "lastMove": "NTH",
+    "lastPoints": 6,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "NTH(6)"
+  },
+  {
+    "level": 2,
+    "status": "Locked",
+    "tileBag": "VAUEGXWNDCASEETRTSPDPQATIS*TUTE*BEOOEHAILRJDEBFGYOTAAICLKSAUHOSFMREWOLAOEEEHUMREDLRVROITZE",
+    "playerId": 4,
+    "rack": "NAYIGIH",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "NINDINO",
+    "botScore": 14,
+    "lastMove": "INION",
+    "lastPoints": 14,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 14"
+  },
+  {
+    "level": 3,
+    "status": "Locked",
+    "tileBag": "OMTEEPEIQCVOOEEKPGGRFASEBHETEXTOHNNIWUANNRRLOEHNUZUASOYDMAERVRTLODALJCEIIWTTIHSSIDIEDRAAEG",
+    "playerId": 4,
+    "rack": "B*F*UTO",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "LAAIYSD",
+    "botScore": 16,
+    "lastMove": "SAYID",
+    "lastPoints": 16,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "Y",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 16"
+  },
+  {
+    "level": 4,
+    "status": "Locked",
+    "tileBag": "REEIDTQDSVLAEEBDBUATRIO*IADOTGFEIPHOERAGANOKARUSRALITEYTCECTNEIYRXO*LINMHWSAUSWJEUFIELDZHA",
+    "playerId": 4,
+    "rack": "NSTMVOH",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "PEOOEGN",
+    "botScore": 24,
+    "lastMove": "PONGEE",
+    "lastPoints": 24,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 2,
+        "letter": "P",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "G",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 24"
+  },
+  {
+    "level": 5,
+    "status": "Locked",
+    "tileBag": "TTEHIOUBNTNEDQERETAKEEOEIAH*RSDAVAONMTICAADPEGTISEULHIUSIVIOG*IAECWNRENFJLWASXEPYLTDAFZOMB",
+    "playerId": 4,
+    "rack": "YOLHOOS",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "RERUGDR",
+    "botScore": 18,
+    "lastMove": "GRUED",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "G",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "U",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 6,
+    "status": "Locked",
+    "tileBag": "RDSEUPEPIKFDAHHIVNIIUCJWRBEEABITOHAIEMATSNVTENOOEREYFEOLYMGWC*SAEEDALTASXDTHOGAONEOI*RUURT",
+    "playerId": 4,
+    "rack": "LOASETR",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "NDZIGLQ",
+    "botScore": 16,
+    "lastMove": "ZING",
+    "lastPoints": 16,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "Z",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "G",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 16"
+  },
+  {
+    "level": 7,
+    "status": "Locked",
+    "tileBag": "LMINBSHVTKUODWOINAHLTGLUQT*EDIDADDACF*AOIYSXOEURWGESEEEYEULSAANPARTRZAAEJETGOMCNFNOEHOSERI",
+    "playerId": 4,
+    "rack": "VIIERTP",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "BTHEIOR",
+    "botScore": 22,
+    "lastMove": "BOTHER",
+    "lastPoints": 22,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "B",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 22"
+  },
+  {
+    "level": 8,
+    "status": "Locked",
+    "tileBag": "ALGAEIDYOCTISOHLENXDAATWOOIETIEMBPWSGGEEAFETHERNIPNZQANYARRDCERLN*ROJUML*ISEUTVORFUSTDDSHK",
+    "playerId": 4,
+    "rack": "EUOHTEI",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "AVIAEOB",
+    "botScore": 24,
+    "lastMove": "ABOVE",
+    "lastPoints": 24,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "B",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "V",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 24"
+  },
+  {
+    "level": 9,
+    "status": "Locked",
+    "tileBag": "FSNOMPAYTEUAMYTULVIRINCDUDGEGQGSBSDOOIERAAEFOVERLUDI*IEXK*EJHAAZIOOEWNDEHTSHROECRENEARBWIO",
+    "playerId": 4,
+    "rack": "NLALTTP",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "HTTIAES",
+    "botScore": 53,
+    "lastMove": "ATHEIST",
+    "lastPoints": 53,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 1,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 53"
+  },
+  {
+    "level": 10,
+    "status": "Locked",
+    "tileBag": "CESEHNAEADOVIIGANIRTAOYLGPAELMDRETNREEXSGNDSUUETISLTIFLBEJDUEADHKOTVERWAOOQTIFIWIONEHPA*UO",
+    "playerId": 4,
+    "rack": "YZHAETR",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "OCSMBR*",
+    "botScore": 65,
+    "lastMove": "RECOMBS",
+    "lastPoints": 65,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 1,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "e",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "C",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "M",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "B",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 65"
+  },
+  {
+    "level": 1,
+    "status": "In progress",
+    "tileBag": "GHYLBXNGGHOEINTERVEATIOSIEOFMBTQUILRAO*VRIOMTNPUSETDAEJDNSUUCIDLTEERWHANADOKAEYZTFEIESAPEO",
+    "playerId": 5,
+    "rack": "EL*RIAS",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "OHCARWD",
+    "botScore": 12,
+    "lastMove": "CHAW",
+    "lastPoints": 12,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "C",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "W",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "CHAW(12)"
+  },
+  {
+    "level": 2,
+    "status": "Locked",
+    "tileBag": "AEEISNAITTNTWUOAGEGDCUAALRONESUEERTIIOYRTAEADILVODNHTPPFBIMHBORKUYLE*ZOSLRHEIX*SCSMVRENTOH",
+    "playerId": 5,
+    "rack": "JWDEDAA",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "EQIGOEF",
+    "botScore": 11,
+    "lastMove": "QI",
+    "lastPoints": 11,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "Q",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 11"
+  },
+  {
+    "level": 3,
+    "status": "Locked",
+    "tileBag": "NJRZREERMEFEOIXSEHONAEDALLHVGTESUEAAOLIERUIECSHRGNIADOASGO*KOAOIRWUDDSNMWLIT*FEBINAHETBDTP",
+    "playerId": 5,
+    "rack": "QUAETYP",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "TYITCVO",
+    "botScore": 10,
+    "lastMove": "TIVY",
+    "lastPoints": 10,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "V",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "Y",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 10"
+  },
+  {
+    "level": 4,
+    "status": "Locked",
+    "tileBag": "SLIRAATGIAWEIBEMN*EMILTCIEETERUBLNDGTYEVOKAANPHAJDQLRNEZIOAWUEOORXAHEUDTNTRSEEDCIEASDHGUY*",
+    "playerId": 5,
+    "rack": "FOSSHPI",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "OVRTFOO",
+    "botScore": 8,
+    "lastMove": "VROT",
+    "lastPoints": 8,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "V",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 8"
+  },
+  {
+    "level": 5,
+    "status": "Locked",
+    "tileBag": "EHEJOAHASOTUUOAFVDRNBTFWPEXIDIEAOAVRLMECIHRKZDRTEAIAEEGONOTLIGEBIGNEUMDWCRHN*EOL*IAYERQYTD",
+    "playerId": 5,
+    "rack": "USSOESN",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "TLTAIPS",
+    "botScore": 20,
+    "lastMove": "SPITAL",
+    "lastPoints": 20,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "P",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 20"
+  },
+  {
+    "level": 6,
+    "status": "Locked",
+    "tileBag": "BUGRONEODXDDEI*ASAMTWRHALGPIAEAEIEZNHHRUVTEDRTHCPCA*EAEERELYFUTEIIOQIBOONIOTWRUIKVAATJOSDS",
+    "playerId": 5,
+    "rack": "EETMYLO",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "SNSGLFN",
+    "botScore": 0,
+    "lastMove": null,
+    "lastPoints": null,
+    "lastRow": -1,
+    "lastCol": -1,
+    "boardState": [],
+    "message": "0 vs 0"
+  },
+  {
+    "level": 7,
+    "status": "Locked",
+    "tileBag": "OOYLUSESOCBWTSCHUBEALJOUFKTIRINZNOATAPREEHNAVNDMGETOIIEEOEAQIFYTDDEG*AHTSIXW*IVAIELRALSPGN",
+    "playerId": 5,
+    "rack": "OERRMEE",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "ADTDURH",
+    "botScore": 8,
+    "lastMove": "HAUD",
+    "lastPoints": 8,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "U",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 8"
+  },
+  {
+    "level": 8,
+    "status": "Locked",
+    "tileBag": "LWIEOCLRCID*ERNVAEABIODADRGTHQNHAUKYFSYSIDWEGJOAIESEREZOAXT*NOPTVEROEIBEPHOETOUNISNSLEELAT",
+    "playerId": 5,
+    "rack": "MRAHGDT",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "IUMFAUT",
+    "botScore": 24,
+    "lastMove": "MUFTI",
+    "lastPoints": 24,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "M",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "U",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "F",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 24"
+  },
+  {
+    "level": 9,
+    "status": "Locked",
+    "tileBag": "GTRO*UPRMIEHEEULIWFBTGKAFSITIGEEJVEODNVPS*ORDSUHSOTNYERIDHOLNZLAAOTEATXYNALRAAMQDANECHDIET",
+    "playerId": 5,
+    "rack": "SECREBW",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "AEOIOIU",
+    "botScore": 4,
+    "lastMove": "EAU",
+    "lastPoints": 4,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "U",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 4"
+  },
+  {
+    "level": 10,
+    "status": "Locked",
+    "tileBag": "PCNYWFUULPETUTSZAIOOKWORNEBJIE*UTDIEQORGGECDAISAOAAVETHHTDINEARIYXIGEREAEESHVBIDSLMNMHALRT",
+    "playerId": 5,
+    "rack": "OAOTDES",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "F*ORNLE",
+    "botScore": 57,
+    "lastMove": "REFLOWN",
+    "lastPoints": 57,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 1,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "F",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "w",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 57"
+  },
+  {
+    "level": 1,
+    "status": "In progress",
+    "tileBag": "PYEFAGPEDRDMNCTIQDUEGAJHOLOWNAF*ETIETZTHBSMLEVTOCUIRASTHKNENUOESOOHLBWIRILAAEIERRGEDST*IDN",
+    "playerId": 6,
+    "rack": "VESAIRU",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "AOEAXOY",
+    "botScore": 12,
+    "lastMove": "YEX",
+    "lastPoints": 12,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "Y",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "X",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "YEX(12)"
+  },
+  {
+    "level": 2,
+    "status": "Locked",
+    "tileBag": "ANSOPTREADUIHIUIMOSLGOLOHRAAIIHBUEIENROEAEDAERKSRENRDJA*OTELETXMZCEIPVDHVTF*WYTETIACDETQAE",
+    "playerId": 6,
+    "rack": "WSGFLOO",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "SNNYUBG",
+    "botScore": 20,
+    "lastMove": "SUNNY",
+    "lastPoints": 20,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "U",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "Y",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 20"
+  },
+  {
+    "level": 3,
+    "status": "Locked",
+    "tileBag": "OGAHGRZIEF*EAS*TLFULIHINAEETOKDCSEVUPAESEYXRIEVOOUIUDTLARNIDDQEOPTHWWATONASTIRSENICREAEOBM",
+    "playerId": 6,
+    "rack": "BTYADJR",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "MHNLEGO",
+    "botScore": 18,
+    "lastMove": "LONGE",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "G",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 4,
+    "status": "Locked",
+    "tileBag": "YTTUHWGEQSORNRNROCDREOAITIUSIURAR*FEIOEMBEOVXIFTW*ETZOEALSSLGALHHNDALBEEAKEJGIEVCOIENYPSUT",
+    "playerId": 6,
+    "rack": "DAAADHN",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "PIMETOD",
+    "botScore": 24,
+    "lastMove": "DEMPT",
+    "lastPoints": 24,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "M",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "P",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 24"
+  },
+  {
+    "level": 5,
+    "status": "Locked",
+    "tileBag": "ANEHLTONRUTFOGVEELCWADCLSPISAETOYAOFDISIONM*WKIAEIBGXLAODRQEVSIIIODMREUTRHZETOHRERAEYJNPAN",
+    "playerId": 6,
+    "rack": "EB*EATH",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "DSETGUU",
+    "botScore": 20,
+    "lastMove": "GUSTED",
+    "lastPoints": 20,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "G",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "U",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 20"
+  },
+  {
+    "level": 6,
+    "status": "Locked",
+    "tileBag": "LOINWDEAVQSEOTIAEHHUITTVIEIFEMGGXHYRESSTDIAYDWZNEUALFLSCR*RPODUAECKDJEANAERINNAEROITUPBARO",
+    "playerId": 6,
+    "rack": "GLBEOH*",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "MOTOTES",
+    "botScore": 18,
+    "lastMove": "TOTEMS",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "M",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 7,
+    "status": "Locked",
+    "tileBag": "OGDEQHMIBTISPEREFAATSACYTEIWYCRREEZLKHDDAA*ITUDILBEJVXIERTELIOAOMNAOFEAOUANTSEPN*NGOHOOHED",
+    "playerId": 6,
+    "rack": "TWNRSVI",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "GLEUSUR",
+    "botScore": 20,
+    "lastMove": "LUGERS",
+    "lastPoints": 20,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "U",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "G",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 20"
+  },
+  {
+    "level": 8,
+    "status": "Locked",
+    "tileBag": "LRWIMYEINATFARODLTREAODCLAITMTHECAIPEARSNXEBHPDVFSEI*BOEEWOOTDNTGAEQSIREOIHNYTAGILUERUEGHJ",
+    "playerId": 6,
+    "rack": "UKZOU*A",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "EOVDSNS",
+    "botScore": 24,
+    "lastMove": "DEVONS",
+    "lastPoints": 24,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "V",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 24"
+  },
+  {
+    "level": 9,
+    "status": "Locked",
+    "tileBag": "ITXSBHPETEAMEONJGDDOATWFOENO*DORQITSSRYEIYUADOVRSIAVGMCLWLAONTIAEELZBRREHHE*EHNISCGFEAPDAU",
+    "playerId": 6,
+    "rack": "ENTOURT",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "EAILIUK",
+    "botScore": 20,
+    "lastMove": "ALIKE",
+    "lastPoints": 20,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "K",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 20"
+  },
+  {
+    "level": 10,
+    "status": "Locked",
+    "tileBag": "QTTAFEEISOEDPVSTTCEOEVAEADIABUTRCWUGONIZUSIAEJBRNYOOL*IRELTHAULOKTDEARODRG*NGISWEAAMYIEXMH",
+    "playerId": 6,
+    "rack": "SEEPLND",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "OHIRNHF",
+    "botScore": 16,
+    "lastMove": "RHINO",
+    "lastPoints": 16,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 16"
+  },
+  {
+    "level": 1,
+    "status": "In progress",
+    "tileBag": "AEOGUCPNFIEEFCLTOLIREOOVSIDNEKDTODEUYHENDSBOITHVGELEHPRZRAAEAEGROB*IMIEOS*ADERIWNTUMJURSYX",
+    "playerId": 7,
+    "rack": "NATTLAS",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "TIQHAWA",
+    "botScore": 11,
+    "lastMove": "QI",
+    "lastPoints": 11,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "Q",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "QI(11)"
+  },
+  {
+    "level": 2,
+    "status": "Locked",
+    "tileBag": "IEALOAEEIUSOOCSWDIUEDWTIASRDCNLASEVZTPIOEHROYREOTGBETKHNG*RDEAMNUAEHBVIRJITNPYTHMOUGEI*DEA",
+    "playerId": 7,
+    "rack": "AERLFNQ",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "SFOLXAT",
+    "botScore": 20,
+    "lastMove": "FLOATS",
+    "lastPoints": 20,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 2,
+        "letter": "F",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 20"
+  },
+  {
+    "level": 3,
+    "status": "Locked",
+    "tileBag": "NEVEUHFAVSSGILELTNICBTDTCE*QORSIGTTAOWBAERRUOAUAIROAFOXERJTHDWOMKEINPEAEHDTYIEZDOIR*DALLIU",
+    "playerId": 7,
+    "rack": "EGNOPSA",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "ESYHMEN",
+    "botScore": 22,
+    "lastMove": "MENSH",
+    "lastPoints": 22,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "M",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 22"
+  },
+  {
+    "level": 4,
+    "status": "Locked",
+    "tileBag": "EOCMRDCAUHUREOTEEHPGEEIUTIAEWRLDEQWAANTEJSYTIFVDLOMLNVIUSEOELAERNKSNOXG*TBZONTYHDGSHEAIIIO",
+    "playerId": 7,
+    "rack": "DROTSIP",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "BAAFA*R",
+    "botScore": 16,
+    "lastMove": "LABARA",
+    "lastPoints": 16,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "l",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "B",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 16"
+  },
+  {
+    "level": 5,
+    "status": "Locked",
+    "tileBag": "LRSFEEADTIAQOTWAIHWTGSEVHSA*RINPEBROIHAREAETHFEOAUAUMIRTSNGETDIJXUKILN*AEBLPNMEOOODIZNCSUE",
+    "playerId": 7,
+    "rack": "YOGCEVY",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "DTRLEOD",
+    "botScore": 18,
+    "lastMove": "TODDLE",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 6,
+    "status": "Locked",
+    "tileBag": "ENYGTMRTAAUMQGGVTAZUISWIAIERHDTYHCONPIDOLHEBUEDWIPNDOVKAUEEOEIISIDBSES*STENR*AELEEAFTHJXOF",
+    "playerId": 7,
+    "rack": "CLTRORA",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "OOENARL",
+    "botScore": 16,
+    "lastMove": "LOANER",
+    "lastPoints": 16,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 16"
+  },
+  {
+    "level": 7,
+    "status": "Locked",
+    "tileBag": "EAEIFTEECYLEDBXMOJOSRQASKDDVIYAZTLNONDIEITAEH*HTUULARONESHNOTRINIUBSEOHIGOEPTLIEFEGDMAWPAS",
+    "playerId": 7,
+    "rack": "VRTU*CO",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "ARWGEAR",
+    "botScore": 20,
+    "lastMove": "WAGER",
+    "lastPoints": 20,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "W",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "G",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 20"
+  },
+  {
+    "level": 8,
+    "status": "Locked",
+    "tileBag": "AOIROOXEDHIKUDEALECEHMBANAODIOTGVPPVR*TRNGYIRLSO*BFREREYTASGNUDHMSJLTSUEOEEWITIAADESUTAIHA",
+    "playerId": 7,
+    "rack": "NFOECWT",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "EQIENLZ",
+    "botScore": 30,
+    "lastMove": "EZINE",
+    "lastPoints": 30,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "Z",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 30"
+  },
+  {
+    "level": 9,
+    "status": "Locked",
+    "tileBag": "MIAR*IREADEFODAEAOTPTDTKHT*OLTEEQCEMELNCSAZVUEDHNIXOEDFRGNSTIEAWHBGAOLAYEIULUEHBNYSTJSRNEV",
+    "playerId": 7,
+    "rack": "GUWPARI",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "SIOORIO",
+    "botScore": 4,
+    "lastMove": "SIRI",
+    "lastPoints": 4,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 4"
+  },
+  {
+    "level": 10,
+    "status": "Locked",
+    "tileBag": "GANTW*LSMBNCBJAEAQDOESIEPOU*RUKIYWIAGGXEFVDUSORIAEENAMDRLDIIAPTIOHOEHZDEEVYTLONITNORRFEESE",
+    "playerId": 7,
+    "rack": "TLTRTCE",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "HOHSAUA",
+    "botScore": 18,
+    "lastMove": "HAHAS",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 1,
+    "status": "In progress",
+    "tileBag": "LQMTEFERNWICRNBFNOYETPOWREAODSVAGD*IKEASSINSIIEIETOXNDEGTOATAAEOARPHESCTA*LOMUIYOIBADHEZRJ",
+    "playerId": 8,
+    "rack": "RLHUDUU",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "TELVGHE",
+    "botScore": 16,
+    "lastMove": "LETHE",
+    "lastPoints": 16,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "LETHE(16)"
+  },
+  {
+    "level": 2,
+    "status": "Locked",
+    "tileBag": "VSMAEOXWEUEIYNECBANTIUAHITSFJMNNAEOVHBDTATNH*RRIEOLIEIDALTEAQSGEOEDAIPOERIDOESCTOZUFERURHY",
+    "playerId": 8,
+    "rack": "GRALLKT",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "OG*WDSP",
+    "botScore": 18,
+    "lastMove": "GOWFS",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "G",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "W",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "f",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 3,
+    "status": "Locked",
+    "tileBag": "IFUSHOWOSFSSIGSDLDEBAWAVLTEGATNRAAGEUEEOIEEPEOIDUMXPNBROLKRTYT*VAECHTIIAELUNNEEZDEIAYRMHIH",
+    "playerId": 8,
+    "rack": "ATDCNQO",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "JTRO*RO",
+    "botScore": 12,
+    "lastMove": "ROJI",
+    "lastPoints": 12,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "J",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "i",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 12"
+  },
+  {
+    "level": 4,
+    "status": "Locked",
+    "tileBag": "IIEN*KTSSBTELDNMTEIAOOTRLCIPRUEWGRRAEAAADODLOETVDRIAIMFSXEUEAYBQZOETANNOGOFESCHIDSHVAHEGUN",
+    "playerId": 8,
+    "rack": "URIYOJP",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "TE*LEWH",
+    "botScore": 20,
+    "lastMove": "WHEAL",
+    "lastPoints": 20,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "W",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "a",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 20"
+  },
+  {
+    "level": 5,
+    "status": "Locked",
+    "tileBag": "LTUCSFUADWAJIEI*R*KXUCSARIQODEALATBMDAYERHEYONTIALIEAPEZVNDIMPSOGETOTRULEGSHWESTEOOEAIFNBT",
+    "playerId": 8,
+    "rack": "HDVRONN",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "HGOEREI",
+    "botScore": 14,
+    "lastMove": "HIREE",
+    "lastPoints": 14,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 14"
+  },
+  {
+    "level": 6,
+    "status": "Locked",
+    "tileBag": "XIOIANLUA*ESFAOORYIDLEQUTGOOETETSVETTRVSOSAHEHNDARAFD*CEGNGUMWPAHEKDUCIEDSYINMLAJIBEEBOTIW",
+    "playerId": 8,
+    "rack": "RELNHZO",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "PEIRATR",
+    "botScore": 18,
+    "lastMove": "REPAIR",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "P",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 7,
+    "status": "Locked",
+    "tileBag": "MTLTERWID*IODDOTROOLOXCODGRUTRUEZHTEWROEAUEFEPPSOAIVSLYGNDQGEISHETKAMANIIENHIEICFALHRUBASJ",
+    "playerId": 8,
+    "rack": "ESAENTE",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "A*NYVAB",
+    "botScore": 26,
+    "lastMove": "BHAVAN",
+    "lastPoints": 26,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 2,
+        "letter": "B",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "h",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "V",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 26"
+  },
+  {
+    "level": 8,
+    "status": "Locked",
+    "tileBag": "ASGEIEDUTEM*NRASITAEPOINDEIDAFPOZGTDOREHVNQOFCLEYGOWOSITJBAETHBTAUYNVHCRRLEUHOLMOSLEEIXKIT",
+    "playerId": 8,
+    "rack": "ENRAAED",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "SURI*WA",
+    "botScore": 18,
+    "lastMove": "WUXIAS",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "W",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "U",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "x",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 9,
+    "status": "Locked",
+    "tileBag": "IDRVFBGHTOYEDCDRAMLSTHTYSLSAUUAEOITTR*TQEKOON*AGIUELROFARAIINENAWSHPZSUWEGIALHXTJNOEIEPMIE",
+    "playerId": 8,
+    "rack": "EEONOCD",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "ERAEVBD",
+    "botScore": 28,
+    "lastMove": "BRAVED",
+    "lastPoints": 28,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 2,
+        "letter": "B",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "V",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 28"
+  },
+  {
+    "level": 10,
+    "status": "Locked",
+    "tileBag": "BEUNNGVRAATHEIENSENIUJPSEGATTDRLDFYHNTOOCRRTLAOGKWSSEH*RQOOFCMUXAEISRELDMEOEOWBTTOVAH*IALE",
+    "playerId": 8,
+    "rack": "IUAAIPY",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "ZEIDEDI",
+    "botScore": 14,
+    "lastMove": "DIDIE",
+    "lastPoints": 14,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 14"
+  },
+  {
+    "level": 1,
+    "status": "In progress",
+    "tileBag": "QTLPANRSRITNIAAUUECDAKOAYACVODBRF*TEIIFXOHEEUIOHTOE*DRGINHENNGWPARUTLLIOWSSSHSEEELZADBOMMA",
+    "playerId": 9,
+    "rack": "EVEREYI",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "OJTDEGT",
+    "botScore": 12,
+    "lastMove": "TOTED",
+    "lastPoints": 12,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "TOTED(12)"
+  },
+  {
+    "level": 2,
+    "status": "Locked",
+    "tileBag": "PTEDBOTIOSUEOVEHAHELNMGSJNUAFTCRLTDMIIODIWUNENUHVOAWTTNDZEEIL*KTROBXIAARIYRPCSQAOEHDAGERAI",
+    "playerId": 9,
+    "rack": "F*GRESE",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "OEAELSY",
+    "botScore": 12,
+    "lastMove": "EALES",
+    "lastPoints": 12,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 12"
+  },
+  {
+    "level": 3,
+    "status": "Locked",
+    "tileBag": "XCLVAISAEYCKNUEFUHEGEOPEUEIEBTGAATRSMMITHRRINSWIELNESTNDODDIATH*QOELPRZHVDETO*RAEALWTOEOIG",
+    "playerId": 9,
+    "rack": "NFDUJAY",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "ARSOOIB",
+    "botScore": 16,
+    "lastMove": "BIROS",
+    "lastPoints": 16,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "B",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 16"
+  },
+  {
+    "level": 4,
+    "status": "Locked",
+    "tileBag": "AOSTDETOFEYIHTEEIODGRTMSALGGRO*LKNMTNOPCPUEZSLAEASEAIHNXIEDEEETYURIENWDUIDTILHAWSOBBQHVRFR",
+    "playerId": 9,
+    "rack": "VNOAAUE",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "RIAC*JO",
+    "botScore": 16,
+    "lastMove": "ORGIAC",
+    "lastPoints": 16,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 2,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "g",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "C",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 16"
+  },
+  {
+    "level": 5,
+    "status": "Locked",
+    "tileBag": "AGDZHKPQATEMTWIJD*RFBSLDAAOPNVYMNAGUUFOIURAESBEEITSSECRLEOOXDNEAIENLTEHNTOWEHTDSEUARIYIO*R",
+    "playerId": 9,
+    "rack": "LVORTGH",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "COEAEII",
+    "botScore": 7,
+    "lastMove": "CIAO",
+    "lastPoints": 7,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "C",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 7"
+  },
+  {
+    "level": 6,
+    "status": "Locked",
+    "tileBag": "TNGOAHMAALALLRYEBEQOBMHASZSVOSUAONEUFPPEJTKDOOEOLIEGIIERUSEFSAD*IERITHDRXTNNAETH*DTEIRCRTY",
+    "playerId": 9,
+    "rack": "IEEWWVO",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "CGDUIAN",
+    "botScore": 22,
+    "lastMove": "ACING",
+    "lastPoints": 22,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "C",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "G",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 22"
+  },
+  {
+    "level": 7,
+    "status": "Locked",
+    "tileBag": "NREBUOSHYXMEPINERRDELESBTAIIGLCAOATR*FOCWFOTEANTTGLEEKZESODAMAEPUASEORWGHITODSNTYVIQUOJIVA",
+    "playerId": 9,
+    "rack": "EUIN*DE",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "RHILHAD",
+    "botScore": 18,
+    "lastMove": "HALID",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 8,
+    "status": "Locked",
+    "tileBag": "OIADFYDERASTOHITAINHWEORSROLA*GET*EEUEURAHKFCPEICAUDNOTHOANEIETNITDBADWSVIZNRSEROTLMAGMBPQ",
+    "playerId": 9,
+    "rack": "YIOLLGV",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "EEJXESU",
+    "botScore": 30,
+    "lastMove": "SUJEE",
+    "lastPoints": 30,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "U",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "J",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 30"
+  },
+  {
+    "level": 9,
+    "status": "Locked",
+    "tileBag": "TEENETOABSUEATKFHMOPNDFARAAUUTDLEGQLAIDHWERCILTDHLVIPVGURTTYIENIAOORRNEIJYIEBMXEOCOG*IOEEH",
+    "playerId": 9,
+    "rack": "AANDEOR",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "SSZSSW*",
+    "botScore": 14,
+    "lastMove": "WIZ",
+    "lastPoints": 14,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "W",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "i",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "Z",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 14"
+  },
+  {
+    "level": 10,
+    "status": "Locked",
+    "tileBag": "LREANHOSUDTZICOUNOTSAOWETIEANUVGTDH*IRPAYONEASURQEIHATCLFE*DJREILSWGMTGOVEYETDSNPEFABBALEM",
+    "playerId": 9,
+    "rack": "OERORAD",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "XIIIKEH",
+    "botScore": 14,
+    "lastMove": "KEX",
+    "lastPoints": 14,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "K",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "X",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 14"
+  },
+  {
+    "level": 1,
+    "status": "In progress",
+    "tileBag": "SEEAHIUXATLEKHZLERRHOBOYEGROTHNETAC*TRPTODSVDUIAWSRASONOEAOIVYIQAESDNIRUUEDABPFFNCEDGLW*AL",
+    "playerId": 10,
+    "rack": "MIITEIJ",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "OENGTME",
+    "botScore": 20,
+    "lastMove": "TONEME",
+    "lastPoints": 20,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 2,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "M",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "TONEME(20)"
+  },
+  {
+    "level": 2,
+    "status": "Locked",
+    "tileBag": "*SARLWMBAPWIRORYSUOHMTNLHALDCRDPEORKIXIUIOAIEIEHOENRG*TDEQOEBYEUTEAZNSETFOESVNGDALTAUOIFGD",
+    "playerId": 10,
+    "rack": "TCAEAEH",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "SJVENIT",
+    "botScore": 20,
+    "lastMove": "VINTS",
+    "lastPoints": 20,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "V",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 20"
+  },
+  {
+    "level": 3,
+    "status": "Locked",
+    "tileBag": "ASRACOOECTRHIFEIRDSIZVDBEDWLUTINIU*YWFMDTHLOGQOHMOODAIRAETUNNLPHEJGOE*RTAPEINLVGUAEORXEBAS",
+    "playerId": 10,
+    "rack": "NYAEEST",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "AKTSEEI",
+    "botScore": 18,
+    "lastMove": "KETES",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "K",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 4,
+    "status": "Locked",
+    "tileBag": "EOEVYRINATEOALPOYVTSRTEDESIMLUSGIBEFSDID*IDLF*HWUOMWOOEXNAAHGOZEDAKUETECAHJAEABNLTPAOGIQNR",
+    "playerId": 10,
+    "rack": "NRIRUTE",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "CSITHER",
+    "botScore": 22,
+    "lastMove": "CHIRTS",
+    "lastPoints": 22,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 2,
+        "letter": "C",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 22"
+  },
+  {
+    "level": 5,
+    "status": "Locked",
+    "tileBag": "ANVAMDLHUOCAECGSOOLLJEIWEREGREKGFLMRRENREUXOTOPFOYIWYTHEIUASTANE*UADESTQDANT*DHEANHIOEDITS",
+    "playerId": 10,
+    "rack": "TARZOPS",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "VIIBBIE",
+    "botScore": 11,
+    "lastMove": "VIBE",
+    "lastPoints": 11,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "V",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "B",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 11"
+  },
+  {
+    "level": 6,
+    "status": "Locked",
+    "tileBag": "OORNZALDNYUAAUAGTEXEEINACHEDPALTVGEWSYEKREOSOT*HDPORTBEIGMIMRVJLIIUNWILDSTAAEBRQTNUFTSOIIO",
+    "playerId": 10,
+    "rack": "ESDEORF",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "*EHCEHA",
+    "botScore": 24,
+    "lastMove": "CHALEH",
+    "lastPoints": 24,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "C",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "l",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 24"
+  },
+  {
+    "level": 7,
+    "status": "Locked",
+    "tileBag": "OXHTBAUMHRJDRGESPIEBHGIATIYRUYIDWDTNNCSTTONILECZOONEUDSEAWQTEUEVILEIGVTDOPOAIR*AFESRONREAS",
+    "playerId": 10,
+    "rack": "HMF*AAK",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "ELLEOEA",
+    "botScore": 14,
+    "lastMove": "ALLEE",
+    "lastPoints": 14,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 14"
+  },
+  {
+    "level": 8,
+    "status": "Locked",
+    "tileBag": "ZOAUTKO*TUIEEPIEHECBXYHENEAFRA*FRQENOUNUBEGVDTOODLTAHDODROAMINYWILRRSIPAVGWSSIDEEETAHLCGSS",
+    "playerId": 10,
+    "rack": "ENRAILO",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "IETMJTA",
+    "botScore": 18,
+    "lastMove": "MATTIE",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 2,
+        "letter": "M",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 9,
+    "status": "Locked",
+    "tileBag": "ECNEVAEATDWEHTALCHEU*PAITSBFIAEIMYGHSQOTSOYNUERBULEOA*UAIHMXIGOROOISTEENDIAJWTISDELZRTVLRE",
+    "playerId": 10,
+    "rack": "GNANROP",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "DDKEOFR",
+    "botScore": 22,
+    "lastMove": "FORDED",
+    "lastPoints": 22,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "F",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 22"
+  },
+  {
+    "level": 10,
+    "status": "Locked",
+    "tileBag": "SIVONSGTEENKERISWEAANRAIUGTNHJXLIYERBDZMLRSAHEOAADIOCTLONTD*RDULRTEFOSGOEUOBFPIEWOEAEDYVPH",
+    "playerId": 10,
+    "rack": "AQHEUIT",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "AMCIE*T",
+    "botScore": 59,
+    "lastMove": "TAXEMIC",
+    "lastPoints": 59,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 1,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "x",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "M",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "C",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 59"
+  },
+  {
+    "level": 1,
+    "status": "In progress",
+    "tileBag": "LX*RONEUHDREITRVNEFWGLDOATAIIEVLIMTOIZOSGBEDCUTATKE*NFSYSHIOIAEEEAHCALINNEYDWOGSPERADJPUUT",
+    "playerId": 11,
+    "rack": "AOHASEO",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "RQEMBTR",
+    "botScore": 10,
+    "lastMove": "BERM",
+    "lastPoints": 10,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "B",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "M",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "BERM(10)"
+  },
+  {
+    "level": 2,
+    "status": "Locked",
+    "tileBag": "LMBUNWLRVTDEGBMHRCOTRIPTURUPEATKLTEOIWQAAADHGZEINXIUIN*AOSSHODECLDTOGAE*OVRRSEEFDYOAASEAIE",
+    "playerId": 11,
+    "rack": "EESNIEY",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "HFNIJTO",
+    "botScore": 16,
+    "lastMove": "JOHN",
+    "lastPoints": 16,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "J",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "H",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "N",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 16"
+  },
+  {
+    "level": 3,
+    "status": "Locked",
+    "tileBag": "NAE*SLTSJONVHMAEREMCYODACTEILKAEHNARFIRIOSOWEBSFLEDDGETPAUERNAHHYIGXEOTIOEQWTGIVI*UEERUNSP",
+    "playerId": 11,
+    "rack": "ZLBUTOO",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "DRIAATD",
+    "botScore": 14,
+    "lastMove": "ADRAD",
+    "lastPoints": 14,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 14"
+  },
+  {
+    "level": 4,
+    "status": "Locked",
+    "tileBag": "QREAABTHSPTDOYMMLHUEOEIRKVEDANTTEERUCRAIWTLA*XOEOORJHNEZISVETRSIWINASGALEUOIYEEOINAH*PELSF",
+    "playerId": 11,
+    "rack": "NGFDOUD",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "ACGBDTI",
+    "botScore": 18,
+    "lastMove": "DICTA",
+    "lastPoints": 18,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "C",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 18"
+  },
+  {
+    "level": 5,
+    "status": "Locked",
+    "tileBag": "AJSEDUNAIADINRQAANOCIMRSES*IKOUEHEDMIITAVREEEBRGEORODLHZHINOIETXARAWTSFOALPOTLPCVH*WSEELGN",
+    "playerId": 11,
+    "rack": "FEUDOYT",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "BTTUEYG",
+    "botScore": 22,
+    "lastMove": "BUTTY",
+    "lastPoints": 22,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "B",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "U",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "Y",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 22"
+  },
+  {
+    "level": 6,
+    "status": "Locked",
+    "tileBag": "TAJROOBVPLEKATTDHSRIZELIYSTHEAGRS*NEVPCIOMHWGSEXDIDALAENEFGAQIAESNTFWRNROOANMLUOUEOEDIEBII",
+    "playerId": 11,
+    "rack": "C*RAUYH",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "ETOEDUT",
+    "botScore": 16,
+    "lastMove": "DUETTO",
+    "lastPoints": 16,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "U",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 16"
+  },
+  {
+    "level": 7,
+    "status": "Locked",
+    "tileBag": "SOYGESAHIAEEBOAODHUNTOBRAVUPNNVK*ERUDDLOOEREITRIDSMMLTANITCEHZGTG*UIRHOTIWLNWAOEEJIPECEFQX",
+    "playerId": 11,
+    "rack": "SFTIYAA",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "RLSEDAE",
+    "botScore": 16,
+    "lastMove": "SEALED",
+    "lastPoints": 16,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "L",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "D",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 16"
+  },
+  {
+    "level": 8,
+    "status": "Locked",
+    "tileBag": "SILRELOEDRDCEZOBEAN*IIDUAVINERODCFEMXUHUEHIAVEHEWBPSUYTDYEFNHNSTTAGOERGTWGIKRAOSTRIEPJATEL",
+    "playerId": 11,
+    "rack": "MAQOANL",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "TA*ISOO",
+    "botScore": 47,
+    "lastMove": "ATISHOO",
+    "lastPoints": 47,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 7,
+        "col": 1,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "letter": "T",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "letter": "S",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "letter": "h",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "O",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 47"
+  },
+  {
+    "level": 9,
+    "status": "Locked",
+    "tileBag": "REHBDAOARVEPMLITDTACAYWARRAJGEQGHNCIAEOLSTEEBGLTTEMDITUUSNRFYDEAEEEUNHKOTIOHONNEIOIDISO*VO",
+    "playerId": 11,
+    "rack": "PXLSESF",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "AZIRUW*",
+    "botScore": 34,
+    "lastMove": "WAZIRS",
+    "lastPoints": 34,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 2,
+        "col": 7,
+        "letter": "W",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "letter": "A",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "Z",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "I",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "s",
+        "blank": true,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 34"
+  },
+  {
+    "level": 10,
+    "status": "Locked",
+    "tileBag": "NKIBFOAFQI*OUEWUSOAERHWODIYLNUNTEGBXRTDASLASGDATJEIIA*TTLGYPDHVAZSONPDIMEETEEAREOLRHOIRIOH",
+    "playerId": 11,
+    "rack": "UEASVEE",
+    "score": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "highestScore": 0,
+    "bestScoringWord": null,
+    "bestPoint": 0,
+    "botId": 1,
+    "botRack": "CRNTMEC",
+    "botScore": 10,
+    "lastMove": "MERC",
+    "lastPoints": 10,
+    "lastRow": 7,
+    "lastCol": 7,
+    "boardState": [
+      {
+        "row": 4,
+        "col": 7,
+        "letter": "M",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "letter": "E",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "letter": "R",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "letter": "C",
+        "blank": false,
+        "highlighted": true,
+        "locked": true
+      }
+    ],
+    "message": "0 vs 10"
+  }
+]
