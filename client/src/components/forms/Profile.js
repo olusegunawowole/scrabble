@@ -108,7 +108,6 @@ export default function Profile() {
         photo: user.photo,
       });
     }
-    console.log(user);
   }, []);
   const validateForm = async () => {
     const results = { valid: true };

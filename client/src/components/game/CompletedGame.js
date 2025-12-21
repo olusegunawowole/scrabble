@@ -16,6 +16,7 @@ import CompletedGameBoard from "./CompletedGameBoard";
 import CustomButton from "./CustomButton";
 import ShowCircularProgress from "../static/ShowCircularProgress";
 import Statistics from "../static/Statistics";
+import Alert from "../static/Alert";
 const _ = require("lodash");
 const api = require("../../assets/FetchServices");
 
@@ -102,6 +103,11 @@ const CompletedGame = () => {
     open: false,
     actions: [],
   });
+  const [alert, setAlert] = useState({
+    message: null,
+    open: false,
+  });
+
   const [boardState, setBoardState] = useState({
     cells: [],
     point: null,
@@ -134,7 +140,7 @@ const CompletedGame = () => {
     setStats(data);
   };
 
-  const handleRematch = () => {
+  const handleRematch = async () => {
     const game = gameContext.data.state.completedGames[selectedIndex];
     if (!game) {
       return;
@@ -142,13 +148,39 @@ const CompletedGame = () => {
     const userId = gameContext.user.id;
     const opponentId =
       game.players[0].id === userId ? game.players[1].id : game.players[0].id;
+
+    const result = await api.game.checkPlayerGameStatus({
+      playerId: userId,
+      opponentId,
+    });
+    if (!result) {
+      setAlert({
+        message:
+          "Sorry, we cannot process your request at the moment. Try try again later.",
+        open: true,
+      });
+      return;
+    } else if (result.player.metadata.maxed) {
+      setAlert({
+        message: "You've maxed out the number of concurrent game you can play.",
+        open: true,
+      });
+      return;
+    } else if (result.opponent.metadata.maxed) {
+      setAlert({
+        message: "They cannot accept new challenge.",
+        open: true,
+      });
+      return;
+    }
     gameContext.data.state.opponentId = opponentId;
     pageContext.navigateTo("game");
     gameContext.func.navigateTo(0);
     gameContext.data.state.selectedTabIndex = 1;
     gameContext.data.state.selectedGame = null;
-    gameContext.func.rematch();
+    await gameContext.func.rematch();
     gameContext.setData({ ...gameContext.data });
+    gameContext.data.state.opponentId = null;
   };
 
   useEffect(() => {
@@ -367,6 +399,12 @@ const CompletedGame = () => {
           setStats({ open: false });
         }}
         actions={stats.actions}
+      />
+      <Alert
+        message={alert.message}
+        open={alert.open}
+        onCancel={() => setAlert({ open: false })}
+        onClose={() => setAlert({ open: false })}
       />
     </Stack>
   );

@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { IdleTimerProvider } from "react-idle-timer";
 import io from "socket.io-client";
@@ -68,8 +68,13 @@ function Main() {
       gameContext.setData({ ...gameContext.data });
       console.log("Disconnected:", playerId);
     });
+  }, [socket]);
 
-    socket.on("receive_message", async (messageData) => {
+  useEffect(() => {
+    if (!gameContext.socket) {
+      return;
+    }
+    gameContext.socket.on("receive_message", async (messageData) => {
       const chats = gameContext.data.state.chats;
       // chat with new message goes to the first position
       const chat = await api.chat.fetchOne({ chatId: messageData.chatId });
@@ -109,7 +114,8 @@ function Main() {
       }
       gameContext.setData({ ...gameContext.data });
     });
-  }, [socket]);
+    //}
+  }, [gameContext.socket]);
 
   const logout = async () => {
     try {
@@ -140,7 +146,7 @@ function Main() {
         <Header logout={logout} />
         {pageContext.page.game && <Game />}
         {pageContext.page.completedGame && <CompletedGame />}
-        {pageContext.page.chat && <Chat mainSocket={socket} />}
+        {pageContext.page.chat && <Chat />}
         {pageContext.page.profile && <Profile />}
       </div>
     </IdleTimerProvider>

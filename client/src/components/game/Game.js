@@ -187,11 +187,11 @@ export default function Game() {
         },
       ];
       if (game.status === "finished") {
-        gameContext.data.state.opponentId = opponentId;
         actions.unshift({
           name: "Rematch",
           func: () => {
             handleGameOver(game, selectedIndex);
+            gameContext.data.state.opponentId = opponentId;
             createNewGame();
           },
         });
@@ -306,7 +306,7 @@ export default function Game() {
       } else {
         gameContext.data.state.selectedDuoIndex = selectedIndex; // Adjust selectedDuoIndex
       }
-      gameContext.setData({ ...gameContext.data });
+       gameContext.setData({ ...gameContext.data });
       console.log("New update...");
     });
   }, [socket]);
@@ -383,7 +383,10 @@ export default function Game() {
         setRefresh(!refresh);
         setLoading(false);
         gameContext.func.draw();
-        if (gameContext.user) socket.emit("login", gameContext.user.id); //
+        if (gameContext.user) { 
+          socket.emit("login", gameContext.user.id);
+        }
+        gameContext.setSocket(socket);
       } catch (err) {
         console.log(err);
       }
@@ -839,6 +842,7 @@ export default function Game() {
     const playerId = gameContext?.user.id;
     const opponentId = gameContext.data.state.opponentId;
     const result = await api.game.createNewGame({ playerId, opponentId });
+    gameContext.data.state.opponentId = null;
     if (result.game) {
       formatGame(result.game);
       gameContext.data.state.games = [

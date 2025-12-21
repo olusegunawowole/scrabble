@@ -7,6 +7,7 @@ import ChatHeader from "./ChatHeader";
 import ScrollableFeed from "react-scrollable-feed";
 import bg from "../../assets/images/bg.png";
 import Placeholder from "../static/Placeholder";
+import ShowCircularProgress from "../static/ShowCircularProgress";
 const moment = require("moment");
 const baseUrl = require("../../assets/FetchServices/config.json").baseUrl2;
 const socket = io.connect(baseUrl);
@@ -57,13 +58,14 @@ const style = (isUser) => {
   }
 };
 
-const Chat = ({ mainSocket }) => {
+const Chat = () => {
   const gameContext = useContext(GameContext);
   const [newMessage, setNewMessage] = useState("");
   const [typing, setTyping] = useState(false);
   const data = gameContext.data.state.selectedChat;
   const inputRef = useRef(null);
   const [shouldFocus, setShouldFocus] = useState(false);
+  const [loading, setLoading] = useState(true);
 
   const setIsTyping = (data) => {
     const chats = gameContext.data.state.chats;
@@ -109,9 +111,20 @@ const Chat = ({ mainSocket }) => {
   }, [shouldFocus]);
 
   useEffect(() => {
-    mainSocket.emit("login", gameContext.user.id);
-    mainSocket.on("typing", (data) => setIsTyping(data));
-    mainSocket.on("stop_typing", (data) => setIsTyping(data));
+    gameContext.socket.on("typing", (data) => setIsTyping(data));
+    gameContext.socket.on("stop_typing", (data) => setIsTyping(data));
+  }, [gameContext.socket]);
+
+  useEffect(() => {
+    async function fetch() {
+      const chats = await api.chat.fetchPlayerChat({
+        playerId: gameContext.user.id,
+      });
+      gameContext.data.state.chats = chats;
+      setLoading(false);
+    }
+    fetch();
+    console.log("hi");
   }, []);
 
   const sameDay = (index) => {
@@ -177,18 +190,22 @@ const Chat = ({ mainSocket }) => {
     setNewMessage("");
     setShouldFocus(true);
     gameContext.data.state.selectedChat.draft = null;
-      const chats = gameContext.data.state.chats;
-      const updatedChats = [gameContext.data.state.selectedChat]
-      for(const chat of chats){
-        if(chat.id !== gameContext.data.state.selectedChat.id){
-          updatedChats.push(chat)
-        }
+    const chats = gameContext.data.state.chats;
+    const updatedChats = [gameContext.data.state.selectedChat];
+    for (const chat of chats) {
+      if (chat.id !== gameContext.data.state.selectedChat.id) {
+        updatedChats.push(chat);
       }
+    }
     gameContext.data.state.chats = updatedChats;
     gameContext.data.state.selectedChatIndex = 0;
     const messageData = await api.chat.createMessage(msg);
     socket.emit("send_message", messageData);
   };
+
+  if (loading) {
+    return <ShowCircularProgress height={605} />;
+  }
   if (gameContext.data.state.chats.length === 0) {
     return (
       <Placeholder>
@@ -290,7 +307,7 @@ const Chat = ({ mainSocket }) => {
               className={`text-field`}
               type={"text"}
               value={newMessage}
-              placeholder={"Enter a message"}
+              placeholder={data.isActive ? "Enter a message" : "You cannot send messages because no ongoing game exists between both of you"}
               onChange={handleTyping}
               onKeyDown={handleKeyDown}
               disabled={!data?.isActive}

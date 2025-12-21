@@ -286,15 +286,24 @@ exports.createGame = async (req, res) => {
         opponentId,
         notify: opponentId,
       });
+      await updateChatActiveStatus(playerId, opponentId); //update chat active status
       return res.status(201).json({ status: "pending", game });
     }
 
-    const gameRequest = await db.request.findOne({
+    const gameRequests = await db.request.findAll({
       where: {
         status: "pending",
         createdBy: { [db.Sequelize.Op.ne]: playerId },
       },
     });
+    let gameRequest = null;
+    for(let index = 0; index < gameRequests.length; index++){
+      const activeGameFound = await activeGameExists(playerId, gameRequests[index].createdBy);
+      if(!activeGameFound){
+        gameRequest = gameRequests[index]
+        break;
+      }
+    }
     if (gameRequest) {
       const game = await createNewGame({
         playerId,
@@ -308,7 +317,7 @@ exports.createGame = async (req, res) => {
         acceptedBy: playerId,
       });
       await gameRequest.save();
-
+      await updateChatActiveStatus(playerId, gameRequest.createdBy); //update chat active status
       return res.status(201).json({ status: "active", game });
     }
     // No match found. Save the new game request to db
@@ -440,11 +449,15 @@ exports.submitMove = async (req, res) => {
         player.result = 0;
         opponent.result = 0;
       }
+    
     }
     game.set(gameUpdate);
     await game.save();
     await player.save();
     await opponent.save();
+    if (letters.empty) {
+      await updateChatActiveStatus(player.playerId, player.opponentId); //update chat active status
+    }
     const savedMove = await db.move.create(move);
     for (const wd of move.wordData) {
       wd.moveId = savedMove.id;
@@ -578,6 +591,9 @@ exports.passTurn = async (req, res) => {
     await game.save();
     await player.save();
     await opponent.save();
+    if (game.passCount >= 6) {
+      await updateChatActiveStatus(player.playerId, player.opponentId); //update chat active status
+    }
 
     //Fetch and send updated game to player
     const newData = await fetchOneGame(game.id);
@@ -664,6 +680,7 @@ exports.resign = async (req, res) => {
     game.dateModified = new Date();
     await game.save();
     const newData = await fetchOneGame(game.id);
+    await updateChatActiveStatus(player.playerId, player.opponentId); //update chat active status
     return res.status(200).json(newData);
   } catch (err) {
     console.log(err);
@@ -684,17 +701,34 @@ exports.showGameStatus = async (req, res) => {
   }
 };
 
+exports.showPlayerGameStatus = async (req, res) => {
+  try {
+    const { playerId, opponentId } = req.body;
+    const data = {};
+    data.player = await fetchPlayerGameStatus(playerId);
+    if (opponentId) {
+      data.opponent = await fetchPlayerGameStatus(opponentId);
+    }
+    res.status(200).json(data);
+  } catch (err) {
+    console.log(err);
+    res.status(400).json({ message: message.failed });
+  }
+};
+
 exports.updateGameStatus = async (req, res) => {
   try {
     const data = req.body;
     let count = 0;
     const game = await db.game.findByPk(data.id);
     if (data.status === "delete") {
-      count = deleteGame(data.id);
+      count = await deleteGame(data.id);
+      await updateChatActiveStatus(game.startedBy, game.acceptedBy)
       return res.status(200).json({ deleteCount: count });
     }
     await game.set(data);
     await game.save();
+    await updateChatActiveStatus(game.startedBy, game.acceptedBy)
     const updatedGame = await fetchOneGame(data.id);
     res.status(200).json(updatedGame);
   } catch (err) {
@@ -718,13 +752,12 @@ exports.challengeResponse = async (req, res) => {
         game.status = "declined";
       }
       await game.save();
+      await updateChatActiveStatus(game.startedBy, game.acceptedBy)
       res.status(200).json({ message: accepted ? "accepted" : "declined" });
     } else {
-      res
-        .status(200)
-        .json({
-          message: "Game status not changed. Game already accepted or declined.",
-        });
+      res.status(200).json({
+        message: "Game status not changed. Game already accepted or declined.",
+      });
     }
   } catch (error) {
     console.log(err);
@@ -1128,11 +1161,11 @@ const createLetterBag = () => {
 };
 
 const maxed = async (playerId) => {
-  const query = `SELECT count(g.id) FROM games g JOIN "gamePlayers" gp ON g.id = gp."gameId" WHERE status IN ('active', 'pending') AND gp."playerId" = :playerId`;
+  const query = `SELECT count(id) FROM games WHERE status IN ('active', 'pending') AND ("startedBy" = :playerId or "acceptedBy" = :playerId)`;
   const [result, metadata] = await db.sequelize.query(query, {
     replacements: { playerId: playerId },
   });
-  return result[0].count > 10;
+  return result[0].count >= grid.gameLimit;
 };
 
 function removeLetters({ rack = "", letters = "" }) {
@@ -1362,6 +1395,69 @@ const unlockSoloGame = async ({ playerId, level }) => {
   }
 };
 
+const fetchPlayerGameStatus = async (playerId) => {
+  const query = `SELECT count(id), status FROM games WHERE ("startedBy" = :playerId or "acceptedBy" = :playerId) GROUP BY 2`;
+  const [result, metadata] = await db.sequelize.query(query, {
+    replacements: { playerId: playerId },
+  });
+  const data = {
+    metadata: {
+      gameCount: 0,
+      ongoingGames: 0,
+      ongoingGamesLimit: grid.gameLimit,
+      newGameRoom: grid.gameLimit,
+      maxed: false
+    },
+    status: {
+      active: 0,
+      finished: 0,
+      pending: 0,
+      resigned: 0,
+      "timed-out": 0,
+    },
+  };
+  for (const r of result) {
+    data.status[r.status] = Number(r.count);
+    data.metadata.gameCount += Number(r.count);
+    if (r.status === "active" || r.status === "pending") {
+      data.metadata.ongoingGames += Number(r.count);
+    }
+  }  
+  data.metadata.maxed = data.metadata.ongoingGames >= grid.gameLimit;
+  data.metadata.newGameRoom = data.metadata.ongoingGames > grid.gameLimit ? 0 : grid.gameLimit - data.metadata.ongoingGames; 
+  return data;
+};
+
+const activeGameExists = async (playerId, opponentId) => {
+  let query = `SELECT count(id) 
+                 FROM games 
+                 WHERE "startedBy" IN (:playerId, :opponentId) 
+                 AND "acceptedBy" IN (:playerId, :opponentId) 
+                 AND status IN ('active', 'pending')`;
+  const [results, metadata] = await db.sequelize.query(query, {
+    replacements: { playerId: playerId, opponentId: opponentId },
+  });
+  return results[0].count > 0;
+};
+
+const updateChatActiveStatus = async (playerId, opponentId) => {
+  const query = `SELECT "chatId" 
+                FROM "playerChat" 
+                WHERE "playerId" = :playerId 
+                AND "chatId" IN (SELECT "chatId" FROM "playerChat" WHERE "playerId" = :opponentId)`;
+
+  const [results, metadata] = await db.sequelize.query(query, {
+    replacements: { playerId: playerId, opponentId: opponentId },
+  });
+  if (results.length > 0) {
+    const active = await activeGameExists(playerId, opponentId);
+    const chatId = results[0].chatId;
+    const chat = await db.chat.findByPk(chatId);
+    chat.isActive = active;
+    await chat.save();
+  }
+};
+
 const makeBotMove = async (gameId) => {
   const game = await db.solo.findByPk(gameId);
   const boardState = [];
@@ -1443,5 +1539,5 @@ try {
   });
 } catch (error) {
   console.log(error);
-  console.log("Actiom failed.");
+  console.log("Action failed.");
 }

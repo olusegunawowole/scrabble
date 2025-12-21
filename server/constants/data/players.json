@@ -1,9 +1,9 @@
 [
-    {
-    "firstName": "Francoise",
-    "lastName": "Rautenstrauch",
-    "userName": "frautenstrauch",
-    "email": "frautenstrauch@wordtitans.ca",
+  {
+    "firstName": "John",
+    "lastName": "Doe",
+    "userName": "JD",
+    "email": "jdoe@wordtitans.ca",
     "status": "offline",
     "isActivated": true,
     "country": "Canada",
@@ -17,11 +17,11 @@
     "dateDeleted": null,
     "lastSeen": null
   },
-  {
-    "firstName": "John",
-    "lastName": "Doe",
-    "userName": "JD",
-    "email": "jdoe@wordtitans.ca",
+      {
+    "firstName": "Francoise",
+    "lastName": "Rautenstrauch",
+    "userName": "frautenstrauch",
+    "email": "frautenstrauch@wordtitans.ca",
     "status": "offline",
     "isActivated": true,
     "country": "Canada",

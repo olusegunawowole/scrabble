@@ -55,12 +55,12 @@ io.on("connection", (socket) => {
   });
 
   socket.on("typing", (data) => {
-    console.log(`User ${data.recipientId} is typing...`);
+    console.log(`User is typing...`);
     socket.in(data.recipientId).emit("typing", data);
   });
 
   socket.on("stop_typing", (data) => {
-    console.log(`User ${data.recipientId} stopped typing.`);
+    console.log(`User stopped typing.`);
     socket.in(data.recipientId).emit("stop_typing", data);
   });
 

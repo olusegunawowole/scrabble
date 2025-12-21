@@ -56,6 +56,16 @@ export const checkGameStatus = async (data) => {
     return null;
   }
 };
+export const checkPlayerGameStatus = async (data) => {
+  try {
+    const url = `${BASE_URL}/api/game/player-game-status`;
+    const res = await axios.post(url, data, addCred);
+    return res.data;
+  } catch (err) {
+    console.log(err);
+    return null;
+  }
+};
 
 export const updateGameStatus = async (data) => {
   try {

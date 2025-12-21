@@ -47,7 +47,7 @@ export const GameProvider = ({ children }) => {
 
   const [user, setUser] = useState(null);
   const userRef = useRef(null);
-
+  const [socket, setSocket] = useState(null);
   const [notification, setNotification] = useState({
     open: false,
     message: null,
@@ -293,6 +293,8 @@ export const GameProvider = ({ children }) => {
         startChat,
         clearAll,
         userRef,
+        socket,
+        setSocket,
       }}
     >
       {children}
